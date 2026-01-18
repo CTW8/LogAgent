@@ -1,0 +1,15 @@
+{
+  "model": "sonnet",
+  "permissionMode": "default",
+  "allowedTools": [],
+  "disallowedTools": [],
+  "settingSources": ["user"],
+  "additionalDirectories": [],
+  "executable": "node",
+  "executableArgs": [],
+  "extraArgs": {},
+  "claudeCodePath": "",
+  "includePartialMessages": true,
+  "persistSession": true,
+  "maxEvents": 500
+}
